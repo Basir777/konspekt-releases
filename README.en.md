@@ -9,6 +9,8 @@ Audio and text stay on your computer; cloud services are optional.
 
 macOS 15 or later · Apple Silicon Mac (M1 or newer)
 
+<img src="docs/tour.gif" alt="Tour: home screen, meeting summary and transcript by speaker" width="820">
+
 </div>
 
 ---
@@ -28,6 +30,28 @@ macOS 15 or later · Apple Silicon Mac (M1 or newer)
 - **Updates itself.** New versions are verified by a digital signature and installed after you quit; updates wait while you record.
 
 The interface is in Russian. Speech recognition, summaries and translation support many languages.
+
+## Screenshots
+
+**Home** — start a recording and see what matters right away: tasks with due dates, open questions and recent meetings.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/home-dark.png">
+  <img src="docs/home-light.png" alt="Home screen: recordings, tasks with due dates and open questions">
+</picture>
+
+**Meeting summary** — overview, tasks with owners and due dates, decisions and open questions.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/summary-dark.png">
+  <img src="docs/summary-light.png" alt="Meeting summary with tasks">
+</picture>
+
+**Transcript by speaker** — every line with a timestamp; the player below shows who speaks when.
+
+<img src="docs/transcript-light.png" alt="Meeting transcript by speaker">
+
+The meetings shown are made up. The interface is in Russian.
 
 ## Privacy
 
